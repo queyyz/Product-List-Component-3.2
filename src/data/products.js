@@ -1,5 +1,4 @@
 export const categories = [
-  { id: 'all', name: 'All' },
   { id: 'lipstick', name: 'Lipstick' },
   { id: 'skincare', name: 'Skincare' },
   { id: 'accessories', name: 'Accessories' }
