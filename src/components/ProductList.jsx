@@ -104,14 +104,14 @@ function ProductList({ products, categories, onAddToCart, onViewDetails, isLoadi
                 <div className="actions">
                     <input
                         type="number"
-                        placeholder="Min ¥"
+                        placeholder="Min ฿"
                         style={{ width: 100 }}
                         value={minPrice}
                         onChange={(e) => setMinPrice(e.target.value)}
                     />
                     <input
                         type="number"
-                        placeholder="Max ¥"
+                        placeholder="Max ฿"
                         style={{ width: 100 }}
                         value={maxPrice}
                         onChange={(e) => setMaxPrice(e.target.value)}

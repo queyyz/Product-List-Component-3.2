@@ -102,11 +102,11 @@ function ProductCard({ product, onAddToCart, onViewDetails }) {
                 <div className="price-row">
                     <span className="price-new">
                         {typeof computedPrice === 'number'
-                            ? `$${computedPrice.toLocaleString()}`
+                            ? `฿${computedPrice.toLocaleString()}`
                             : 'Price on request'}
                     </span>
                     {typeof originalPrice === 'number' && discount > 0 && (
-                        <span className="price-old">${originalPrice.toLocaleString()}</span>
+                        <span className="price-old">฿{originalPrice.toLocaleString()}</span>
                     )}
                 </div>
 
